@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" role="img" aria-label="Rodapé em ondas">
+<defs>
+<clipPath id="card"><rect width="1280" height="96" rx="22"/></clipPath>
+<linearGradient id="rg" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#B20000"/><stop offset="0.55" stop-color="#7E0B05"/><stop offset="1" stop-color="#3A2620"/></linearGradient>
+<clipPath id="r0"><path d="M0 40Q160 16 320 40T640 40T960 40T1280 40T1600 40T1920 40T2240 40T2560 40V96H0Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="24s" repeatCount="indefinite"/></path></clipPath>
+<clipPath id="r1"><path d="M0 56Q160 36 320 56T640 56T960 56T1280 56T1600 56T1920 56T2240 56T2560 56V96H0Z"><animateTransform attributeName="transform" type="translate" from="-640 0" to="0 0" dur="16s" repeatCount="indefinite"/></path></clipPath>
+<clipPath id="r2"><path d="M0 72Q160 54 320 72T640 72T960 72T1280 72T1600 72T1920 72T2240 72T2560 72V96H0Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="11s" repeatCount="indefinite"/></path></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1280" height="96" fill="url(#rg)" clip-path="url(#r0)" opacity="0.35"/>
+<rect width="1280" height="96" fill="url(#rg)" clip-path="url(#r1)" opacity="0.6"/>
+<rect width="1280" height="96" fill="url(#rg)" clip-path="url(#r2)" opacity="0.95"/>
+</g>
+</svg>

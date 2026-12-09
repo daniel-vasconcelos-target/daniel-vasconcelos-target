@@ -1,0 +1,43 @@
+# Gera a "cobrinha" que come o gráfico de contribuições e publica os SVGs na branch output.
+name: Cobrinha das contribuições
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia, 06:17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gerar os SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#B20000&color_dots=#ebedf0,#f6c9c5,#e98c84,#cf3f36,#b20000
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FF4D45&color_dots=#161b22,#4c1512,#7d1a14,#b20000,#ff4d45
+
+      - name: Publicar na branch output
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Atualiza a cobrinha"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" output

@@ -5,19 +5,26 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/daniel-zanutto/"><img src="assets/badge-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://teams.microsoft.com/l/chat/0/0?users=daniel.vasconcelos@targetsoftware.com.br"><img src="assets/badge-teams.svg" height="40" alt="Conversar comigo no Teams"></a>
   <a href="mailto:daniel.vasconcelos@targetsoftware.com.br"><img src="assets/badge-email.svg" height="40" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/daniel-zanutto-tech-lead/"><img src="assets/badge-linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="https://targetsoftware.com.br"><img src="assets/badge-target.svg" height="40" alt="Target Software"></a>
 </p>
 
 ## 👋 Sobre mim
 
-Trabalho na **[Target Software](https://targetsoftware.com.br)**, empresa de tecnologia B2B para o setor financeiro. Meu foco é manter as aplicações no ar com segurança, deploy automatizado e o mínimo de trabalho manual.
+Sou **Tech Lead** na **[Target Software](https://targetsoftware.com.br)** e atuo em três frentes: **iniciativas internas**, **projetos** e **sustentação**. Dou direção técnica aos times, ajudo a definir padrões e cuido para que as aplicações rodem com segurança, custo sob controle e o mínimo de trabalho manual.
 
-- ☁️ **Cloud & DevOps:** Azure (App Service, Functions), pipelines no GitHub Actions, infraestrutura como código com Bicep e olho nos custos.
-- 🛡️ **Segurança:** Cloudflare na frente das aplicações (DNS, WAF, TLS, Zero Trust), identidades no Entra ID e segredos no Key Vault.
-- 🤖 **Dev, automação e IA:** .NET e Angular no código; PowerShell, Power Automate, n8n e Claude Code para automatizar o que se repete.
-- 💬 **Fale comigo sobre** Azure, Cloudflare, GitHub Actions e automação.
+| | Área | Como atuo |
+|:-:|---|---|
+| 🏗️ | **Arquitetura** | Desenho de soluções no Azure, migrações para PaaS e infraestrutura como código com Bicep. |
+| 🚀 | **DevOps** | Pipelines de build e deploy no GitHub Actions, seguindo o fluxo dev → homologação → produção. |
+| 🛡️ | **DevSecOps** | Segurança desde o pipeline: Cloudflare na borda (WAF, TLS, Zero Trust), Managed Identity, segredos no Key Vault e acessos por grupo no Entra ID. |
+| 💰 | **FinOps** | Visibilidade e otimização dos custos de nuvem, com recursos dimensionados para o uso real. |
+| 🔧 | **Sustentação** | Monitoramento, diagnóstico de incidentes e melhoria contínua dos ambientes. |
+| 🤖 | **Dev, automação e IA** | .NET e Angular no código; PowerShell, Power Automate, n8n e Claude Code para automatizar o que se repete. |
+
+💬 **Pode me chamar para** falar de arquitetura, deploy, segurança, custos de nuvem ou para destravar um ambiente.
 
 ## 🧰 Stack
 

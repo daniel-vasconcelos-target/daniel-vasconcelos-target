@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="40" viewBox="0 0 113 40" role="img" aria-label="Teams">
+<rect x=".5" y=".5" width="112" height="39" rx="10" fill="#5B5FC7"/>
+<g transform="translate(14 10) scale(.8333)"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-4.5 3.5V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><g fill="#fff"><circle cx="8.2" cy="10.5" r="1.2"/><circle cx="12" cy="10.5" r="1.2"/><circle cx="15.8" cy="10.5" r="1.2"/></g></g>
+<text x="44" y="25" font-family="'Poppins','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#fff" textLength="51" lengthAdjust="spacing">TEAMS</text>
+</svg>

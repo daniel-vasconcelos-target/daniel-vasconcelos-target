@@ -242,11 +242,15 @@ ${onda.corpo}
 
 // ---------- Botões de contato ----------
 const BOTOES = [
+  { arquivo: 'badge-teams', rotulo: 'Teams', cor: '#5B5FC7', icone: 'chat' },
   { arquivo: 'badge-linkedin', rotulo: 'LinkedIn', cor: '#0A66C2', icone: 'linkedin' },
   { arquivo: 'badge-email', rotulo: 'E-mail', cor: '#B20000', icone: 'email' },
   { arquivo: 'badge-target', rotulo: 'Target Software', cor: '#1F140F', icone: 'maleta', borda: '#4A3A33' },
 ];
 const ICONES_BOTAO = {
+  chat: () =>
+    '<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-4.5 3.5V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>' +
+    '<g fill="#fff"><circle cx="8.2" cy="10.5" r="1.2"/><circle cx="12" cy="10.5" r="1.2"/><circle cx="15.8" cy="10.5" r="1.2"/></g>',
   linkedin: (cor) =>
     `<rect x="2" y="2" width="20" height="20" rx="3.5" fill="#fff"/><circle cx="7.3" cy="7.4" r="1.7" fill="${cor}"/><rect x="5.9" y="10" width="2.8" height="8.2" fill="${cor}"/>` +
     `<path fill="${cor}" d="M11 10h2.7v1.2c.5-.8 1.5-1.4 2.9-1.4 2.3 0 3.4 1.4 3.4 4v4.4h-2.8v-3.9c0-1.3-.5-2-1.6-2-1.1 0-1.8.8-1.8 2.1v3.8H11z"/>`,
